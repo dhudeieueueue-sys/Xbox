@@ -1,0 +1,6 @@
+{
+  "name": "Xbox Simulator",
+  "description": "An interactive Xbox dashboard simulator with pixel-perfect replication, keyboard/mouse controls, and game launching mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
